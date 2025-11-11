@@ -1,0 +1,13 @@
+package tpi_backend.tpi_backend;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class TpiBackendApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
